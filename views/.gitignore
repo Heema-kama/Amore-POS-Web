@@ -1,0 +1,4 @@
+/vendor/
+/secrets/serviceaccount.json
+/storage/logs/*.log
+.env
